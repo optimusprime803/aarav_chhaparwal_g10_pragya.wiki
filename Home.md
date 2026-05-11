@@ -64,4 +64,4 @@ To build a strong foundation in finance by gaining practical knowledge, developi
 
 ---
 
-**Contact:** aaravchhaparwal@gmail.com
+**Contact:** aaravrchhaparwal@gmail.com
