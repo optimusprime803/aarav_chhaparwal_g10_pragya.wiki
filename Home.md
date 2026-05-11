@@ -1,5 +1,5 @@
-
-# Aarav Chhaparwal
+# CV
+## Aarav Chhaparwal
 
 ## Applying for the role of Entrepreneur
 
