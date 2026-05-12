@@ -9,6 +9,7 @@
               1) https://www.bookey.app/book/bulls%2C-bears-and-other-beasts<br>
               2) https://www.edelweissmf.com/Files/Insigths/booksummary/pdf/Bulls_Bears_06022024_050814_PM.pdf
 - **14:00** - Deeper research and progress towards second pass of the book: Bulls, Bears and other Beasts.
+- **16:00** - Completion of the second pass of the book Bulls, Bears and other Beasts. Logging off.
 
 
 ## 11/05/2026
