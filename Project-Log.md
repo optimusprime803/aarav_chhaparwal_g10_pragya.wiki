@@ -1,5 +1,8 @@
 # Project Log
 
+## 12/05/2026
+- **10:55** - Logging in
+
 ## 11/05/2026
 - **4:15** — First pass along with 4 chapters complete, logging off
 - **1:50** — Ended research, continued with book
