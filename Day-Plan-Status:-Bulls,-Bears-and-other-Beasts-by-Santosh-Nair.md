@@ -5,8 +5,8 @@
 
 Day | Phase | Task Description | Status
 -- | -- | -- | --
-Day 1 | Initial Reading | Structure Familiarisation: Read the opening chapters to understand the narrative structure, timeline, and how Nair frames India's stock market history through Lala's journey. |  
-Day 2 | Detailed Reading | Market Events Mapping: Continue reading while identifying major market events, scams, and boom-bust cycles covered (e.g. Harshad Mehta, Ketan Parekh, 1992 crash, 2008 crisis). |  
+Day 1 | Initial Reading | Structure Familiarisation: Read the opening chapters to understand the narrative structure, timeline, and how Nair frames India's stock market history through Lala's journey. |  Complete
+Day 2 | Detailed Reading | Market Events Mapping: Continue reading while identifying major market events, scams, and boom-bust cycles covered (e.g. Harshad Mehta, Ketan Parekh, 1992 crash, 2008 crisis). |  In Progress
 Day 3 | Note-Taking | Section Division: Divide the book into thematic and chronological sections (pre-liberalisation, liberalisation era, scam periods, bull runs); record key quotes, characters, and events. |  
 Day 4 | Technical Analysis | Market Mechanics Study: Analyse Nair's portrayal of how Dalal Street works — badla system, circuit filters, SEBI's evolution, retail investor psychology, and broker culture. |  
 Day 5 | External Research | Context Building: Research the real historical events, regulatory milestones, and economic reforms mentioned in the book (1991 liberalisation, SEBI Act, BSE/NSE rivalry) using external sources. |  
