@@ -3,6 +3,7 @@
 ## 12/05/2026
 - **10:55** - Logging in
 - **11:15** - Creation of Mendeley account
+- **12:00** - Lunch Break
 
 ## 11/05/2026
 - **11:30** — Creation of Project Log
