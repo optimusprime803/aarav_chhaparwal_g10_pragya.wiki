@@ -5,6 +5,10 @@
 - **11:15** - Creation of Mendeley account
 - **12:00** - Lunch Break
 - **13:00** - Lunch Break ends, made an account on NotebookLM
+- **13:45** - Added references to Mandeley<br>
+              1) https://www.bookey.app/book/bulls%2C-bears-and-other-beasts<br>
+              2) https://www.edelweissmf.com/Files/Insigths/booksummary/pdf/Bulls_Bears_06022024_050814_PM.pdf
+
 
 ## 11/05/2026
 - **11:30** — Creation of Project Log
