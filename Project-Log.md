@@ -1,6 +1,9 @@
 # Project Log
 
 ## 12/05/2026
+- **10:10** - Logging in
+
+## 12/05/2026
 - **10:55** - Logging in
 - **11:15** - Creation of Mendeley account
 - **12:00** - Lunch Break
@@ -10,6 +13,7 @@
               2) https://www.edelweissmf.com/Files/Insigths/booksummary/pdf/Bulls_Bears_06022024_050814_PM.pdf
 - **14:00** - Deeper research and progress towards second pass of the book: Bulls, Bears and other Beasts.
 - **14:45** - Study about the scams of Harshad Mehta and Ketan Parekh
+- **15:30** - Helped Anuj Gulmire with his GitHub Account, Repos and wiki pages
 - **16:00** - Completion of the second pass of the book Bulls, Bears and other Beasts. Logging off.
 
 
