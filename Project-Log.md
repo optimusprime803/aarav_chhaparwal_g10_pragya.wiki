@@ -4,6 +4,8 @@
 - **10:10** - Logging in, start with third pass
 - **12:15** - Lunch Break
 - **1:15** - Lunch Break ends
+- **3:20** - Meeting with sir
+
 
 ## 12/05/2026
 - **10:55** - Logging in
