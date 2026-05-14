@@ -2,7 +2,8 @@
 
 ## 13/05/2026
 - **10:00** - Logging in, continuing with third pass
-
+- **11:30** - Lunch Break
+- **12:00** - Lunch Break ends
 
 ## 13/05/2026
 - **10:10** - Logging in, start with third pass
