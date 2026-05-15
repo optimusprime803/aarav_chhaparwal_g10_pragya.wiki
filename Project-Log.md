@@ -4,7 +4,8 @@
 - **10:40** - Logging in 
 - **12:00** - Lunch Break
 - **1:00** - Lunch Break ends, start working on the research paper, and the PPT
-- **2:00** - Start reading the final chapters of the book to finish it
+- **2:00** - Start reading the final chapters of the book 
+- **4:00** - Logging off
 
 
 ## 14/05/2026
