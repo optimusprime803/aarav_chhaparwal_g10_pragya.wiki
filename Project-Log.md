@@ -1,6 +1,9 @@
 # Project Log
 
-## 13/05/2026
+## 15/05/2026
+- **10:40** - Logging in 
+
+## 14/05/2026
 - **10:00** - Logging in, continuing with third pass
 - **11:30** - Lunch Break
 - **12:00** - Lunch Break ends
