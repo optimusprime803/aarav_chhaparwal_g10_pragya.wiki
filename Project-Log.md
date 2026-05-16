@@ -2,6 +2,10 @@
 
 ## 16/05/2026
 - **9:30** - Logging in
+- **11:30** - Review @aaravtiwari101110's wiki
+- **1:15** - Lunch break
+- **2:15** - Lunch break ends
+- **2:30** - Start drafting the research paper
 
 ## 15/05/2026
 - **10:40** - Logging in 
