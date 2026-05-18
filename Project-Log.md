@@ -1,11 +1,15 @@
 # Project Log
 
+## 18/05/2026
+- **10:00** - Logging in, continued making the research paper
+
 ## 16/05/2026
 - **9:30** - Logging in
 - **11:30** - Review @aaravtiwari101110's wiki
 - **1:15** - Lunch break
 - **2:15** - Lunch break ends
 - **2:30** - Start drafting the research paper
+- **4:00** - Logging off
 
 ## 15/05/2026
 - **10:40** - Logging in 
@@ -13,7 +17,6 @@
 - **1:00** - Lunch Break ends, start working on the research paper, and the PPT
 - **2:00** - Start reading the final chapters of the book 
 - **4:00** - Logging off
-
 
 ## 14/05/2026
 - **10:00** - Logging in, continuing with third pass
