@@ -2,6 +2,7 @@
 
 ## 18/05/2026
 - **10:00** - Logging in, continued making the research paper
+- **4:00** - Logging off
 
 ## 16/05/2026
 - **9:30** - Logging in
