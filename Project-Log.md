@@ -2,6 +2,11 @@
 
 ## 19/05/2026
 - **10:00** - Logging in
+- **1:00** - Lunch Break
+- **2:00** - Lunch Break ends
+- **2:15** - Finished with 2000 word report
+- **4:00** - Logging off
+
 
 ## 18/05/2026
 - **10:00** - Logging in, continued making the research paper
