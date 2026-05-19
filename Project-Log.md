@@ -1,7 +1,7 @@
 # Project Log
 
 ## 19/05/2026
--**10:00** - Logging in
+- **10:00** - Logging in
 
 ## 18/05/2026
 - **10:00** - Logging in, continued making the research paper
