@@ -1,5 +1,9 @@
 # Project Log
 
+## 22/05/26
+- **10:45** - Logging in
+- **11:30** - Complete AI voiceover
+
 ## 21/05/2026
 - **11:00** - Logging in, begin work on presentation
 - **12:45** - Lunch Break
