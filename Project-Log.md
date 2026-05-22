@@ -1,5 +1,13 @@
 # Project Log
 
+## 21/05/2026
+- **11:00** - Logging in, begin work on presentation
+- **12:45** - Lunch Break
+- **1:15** - Lunch Break Ends, continue work on presentation
+- **3:00** - Complete presentation
+- **3:30** - Meeting with sir, followed by logging off
+
+
 ## 20/05/2026
 - **11:00** - Logging in, begin work on presentation
 - **12:45** - Lunch Break
