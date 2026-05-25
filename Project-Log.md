@@ -1,5 +1,8 @@
 # Project Log
 
+## 23/05/26
+- **11:00** - Final Presentation with sir. Internship finished.
+
 ## 22/05/26
 - **10:45** - Logging in
 - **11:30** - Complete AI voiceover
@@ -15,7 +18,6 @@
 - **3:00** - Complete presentation
 - **3:30** - Meeting with sir, followed by logging off
 
-
 ## 20/05/2026
 - **11:00** - Logging in, begin work on presentation
 - **12:45** - Lunch Break
@@ -28,7 +30,6 @@
 - **2:00** - Lunch Break ends
 - **2:15** - Finished with 2000-word report
 - **4:00** - Logging off
-
 
 ## 18/05/2026
 - **10:00** - Logging in, continued making the research paper
